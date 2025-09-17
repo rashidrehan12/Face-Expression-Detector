@@ -4,8 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Advanced Face Expression Detector</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <!-- Font Awesome -->
+    <link 
+      rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
     <link rel="stylesheet" href="index.css" />
+
+    <!-- Face API -->
     <script
       defer
       src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"
@@ -90,16 +102,11 @@
               <div class="status-bar">
                 <div class="status-item">
                   <div id="ai-status" class="status-dot loading"></div>
-                  <span
-                    >AI Models: <span id="ai-status-text">Loading</span></span
-                  >
+                  <span>AI Models: <span id="ai-status-text">Loading</span></span>
                 </div>
                 <div class="status-item">
                   <div id="detection-status" class="status-dot inactive"></div>
-                  <span
-                    >Detection:
-                    <span id="detection-status-text">Inactive</span></span
-                  >
+                  <span>Detection: <span id="detection-status-text">Inactive</span></span>
                 </div>
                 <div class="status-item">
                   <div id="fps-counter" class="status-dot inactive"></div>
@@ -194,7 +201,9 @@
       <div class="tutorial-content">
         <button id="tutorial-close" class="tutorial-close">&times;</button>
         <h3 id="tutorial-title">Welcome to Face Expression Detector</h3>
-        <p id="tutorial-content">This application uses AI to detect your facial expressions in real-time.</p>
+        <p id="tutorial-content">
+          This application uses AI to detect your facial expressions in real-time.
+        </p>
         <div class="tutorial-buttons">
           <button id="tutorial-prev" class="tutorial-btn prev">Previous</button>
           <button id="tutorial-next" class="tutorial-btn next">Next</button>
